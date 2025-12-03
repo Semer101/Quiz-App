@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Trivia Questions</h1>
+    <div id="start-container" class="start-container">
+      <p>Enter your name:</p>
+      <input type="text" id="username" placeholder="Your Name" required />
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+    <div id="quiz" style="display: none;">
+      <div id="question-container" class="question-container">
+        <h2 id="question">Question text</h2>
+        <ul id="answer-buttons" class="btn-grid"></ul>
+      </div>
+      <div class="controls">
+        <button id="next-btn" class="next-btn btn hidden">Next</button>
+      </div>
+    </div>
+    <div id="score-container" class="score-container hidden">
+      <h2>Great job, <span id="player-name"></span>!</h2>
+      <p>Your Score: <span id="score"></span> / <span id="total"></span></p>
+      <button id="restart-btn" class="restart-btn btn">Restart Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
